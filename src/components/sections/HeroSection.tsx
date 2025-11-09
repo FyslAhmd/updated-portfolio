@@ -17,16 +17,22 @@ export function HeroSection() {
             alt=""
             width={650}
             height={650}
-            className="pointer-events-none absolute top-30 left-1/2 -translate-y-20 sm:-translate-y-[180px] -translate-x-1/2 w-[300px] sm:w-[400px] md:w-[650px] opacity-30"
+            className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] sm:w-[400px] md:w-[550px] opacity-40"
             priority
           />
 
           {/* Main Content */}
           <div className="relative ml-4 md:ml-12 z-100">
-            <h1 className="pointer-events-none text-3xl md:text-5xl font-spartan mr-12">
+            <h1 
+              className="pointer-events-none text-3xl md:text-5xl mr-12"
+              style={{ fontFamily: 'var(--font-spartan)' }}
+            >
               Faysal Ahmad
             </h1>
-            <p className="pointer-events-none font-serif italic my-4 md:my-8">
+            <p 
+              className="pointer-events-none italic my-4 md:my-8"
+              style={{ fontFamily: 'var(--font-merriweather)' }}
+            >
               MERN Stack Developer
             </p>
 
@@ -51,11 +57,11 @@ export function HeroSection() {
         {/* Right Image */}
         <div className="z-50 hidden lg:block">
           <Image
-            src="/assets/images/HeroImg3.png"
+            src="/faysalHeroImage.png"
             alt="Faysal Ahmad"
-            width={700}
-            height={700}
-            className="pr-20 w-[500px] xl:w-[700px]"
+            width={900}
+            height={900}
+            className="w-[650px] xl:w-[850px]"
             priority
           />
         </div>
