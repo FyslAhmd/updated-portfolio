@@ -1,7 +1,10 @@
 import { Header } from "@/components/layout/Header";
+import { Footer } from "@/components/layout/Footer";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { ProjectsSection } from "@/components/sections/ProjectsSection";
 import { AboutMeSection } from "@/components/sections/AboutMeSection";
+import { SkillsSection } from "@/components/sections/SkillsSection";
+import { ContactSection } from "@/components/sections/ContactSection";
 import { PhysicsCanvas } from "@/components/canvas/PhysicsCanvas";
 import { ScrollToProjects } from "@/components/ui-custom/ScrollToProjects";
 
@@ -25,10 +28,14 @@ export default function Home() {
       {/* About Me Section */}
       <AboutMeSection />
       
-      {/* Other sections will be added below */}
-      <section id="skills" className="min-h-screen max-w-7xl mx-auto px-4">
-        {/* Skills section coming soon */}
-      </section>
+      {/* Skills Section */}
+      <SkillsSection />
+      
+      {/* Contact Section */}
+      <ContactSection />
+      
+      {/* Footer */}
+      <Footer />
     </>
   );
 }
