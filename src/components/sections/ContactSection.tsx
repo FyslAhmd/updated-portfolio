@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import { User, Mail } from "lucide-react";
+import { User, Mail, Send, CheckCircle, AlertCircle } from "lucide-react";
 
 export function ContactSection() {
   const [formData, setFormData] = useState({
@@ -10,13 +10,46 @@ export function ContactSection() {
     email: "",
     message: "",
   });
+  const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
+  const [errorMessage, setErrorMessage] = useState("");
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    // Handle form submission - you can integrate with your backend or email service
-    console.log("Form submitted:", formData);
-    // Reset form
-    setFormData({ name: "", email: "", message: "" });
+    setStatus("loading");
+    setErrorMessage("");
+
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(formData),
+      });
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        throw new Error(data.error || "Failed to send message");
+      }
+
+      setStatus("success");
+      setFormData({ name: "", email: "", message: "" });
+      
+      // Reset success message after 5 seconds
+      setTimeout(() => {
+        setStatus("idle");
+      }, 5000);
+    } catch (error) {
+      setStatus("error");
+      setErrorMessage(error instanceof Error ? error.message : "Failed to send message");
+      
+      // Reset error message after 5 seconds
+      setTimeout(() => {
+        setStatus("idle");
+        setErrorMessage("");
+      }, 5000);
+    }
   };
 
   const handleChange = (
@@ -106,10 +139,37 @@ export function ContactSection() {
           </div>
           <button
             type="submit"
-            className="w-full text-white bg-[#1788ae] hover:bg-[#1280a4] focus:ring-4 focus:ring-[#4489a0] font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 focus:outline-none"
+            disabled={status === "loading"}
+            className="w-full text-white bg-[#1788ae] hover:bg-[#1280a4] focus:ring-4 focus:ring-[#4489a0] font-medium rounded-lg text-sm px-5 py-2.5 mb-2 focus:outline-none disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 transition-all duration-300"
           >
-            Send
+            {status === "loading" ? (
+              <>
+                <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" />
+                Sending...
+              </>
+            ) : (
+              <>
+                <Send className="w-4 h-4" />
+                Send Message
+              </>
+            )}
           </button>
+
+          {/* Success Message */}
+          {status === "success" && (
+            <div className="flex items-center gap-2 p-4 bg-green-900/50 border border-green-500 rounded-lg text-green-200 animate-fadeIn">
+              <CheckCircle className="w-5 h-5 shrink-0" />
+              <p className="text-sm">Message sent successfully! I'll get back to you soon.</p>
+            </div>
+          )}
+
+          {/* Error Message */}
+          {status === "error" && (
+            <div className="flex items-center gap-2 p-4 bg-red-900/50 border border-red-500 rounded-lg text-red-200 animate-fadeIn">
+              <AlertCircle className="w-5 h-5 shrink-0" />
+              <p className="text-sm">{errorMessage}</p>
+            </div>
+          )}
         </form>
       </div>
     </section>
