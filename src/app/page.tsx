@@ -13,7 +13,7 @@ export default function Home() {
   return (
     <div suppressHydrationWarning>
       {/* Header and Hero Section */}
-      <section className="flex flex-col justify-between h-screen max-w-7xl mx-auto">
+      <section className="flex flex-col justify-between h-screen max-w-7xl mx-auto lg:pb-12">
         <Header />
 
         <PhysicsCanvas />
