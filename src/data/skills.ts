@@ -6,20 +6,29 @@ export interface Skill {
 
 export const skills: Skill[] = [
   // Frontend
-  { name: "HTML", level: 90, category: "frontend" },
-  { name: "Tailwind CSS", level: 80, category: "frontend" },
-  { name: "JavaScript", level: 80, category: "frontend" },
-  { name: "React.js", level: 80, category: "frontend" },
+  { name: "HTML/CSS", level: 95, category: "frontend" },
+  { name: "JavaScript", level: 90, category: "frontend" },
+  { name: "TypeScript", level: 85, category: "frontend" },
+  { name: "React.js", level: 90, category: "frontend" },
+  { name: "Next.js", level: 85, category: "frontend" },
+  { name: "Tailwind CSS", level: 95, category: "frontend" },
+  { name: "Framer Motion", level: 75, category: "frontend" },
+  { name: "TanStack Query", level: 80, category: "frontend" },
   
   // Backend
-  { name: "Node.js", level: 40, category: "backend" },
-  { name: "Express.js", level: 40, category: "backend" },
-  { name: "MongoDB", level: 55, category: "backend" },
+  { name: "Node.js", level: 75, category: "backend" },
+  { name: "Express.js", level: 75, category: "backend" },
+  { name: "MongoDB", level: 80, category: "backend" },
+  { name: "PostgreSQL", level: 60, category: "backend" },
+  { name: "MySQL", level: 60, category: "backend" },
+  { name: "Firebase", level: 85, category: "backend" },
   
   // Tools
-  { name: "Git", level: 85, category: "tools" },
-  { name: "GitHub", level: 85, category: "tools" },
-  { name: "Figma", level: 40, category: "tools" },
+  { name: "Git/GitHub", level: 90, category: "tools" },
+  { name: "Docker", level: 60, category: "tools" },
+  { name: "Figma", level: 70, category: "tools" },
+  { name: "Postman", level: 85, category: "tools" },
+  { name: "Vite", level: 90, category: "tools" },
 ];
 
 export const skillCategories = {
