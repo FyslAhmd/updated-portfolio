@@ -13,6 +13,39 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: "daily-gigs",
+    title: "Daily Gigs",
+    subtitle: "Micro-Task Job Platform",
+    description:
+      "Daily Gigs is a micro-task platform with role-based dashboards, coin rewards, secure payments, and real-time task submission, enabling seamless collaboration between buyers and workers.",
+    technologies: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React.js",
+      "Vite",
+      "Tailwind CSS",
+      "DaisyUI",
+      "Firebase Authentication",
+      "Firebase Hosting",
+      "Framer Motion",
+      "AOS",
+      "React Router",
+      "TanStack React Query",
+      "Recharts",
+      "Stripe",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Firebase Admin",
+    ],
+    image: "/assets/project/microjobs.png",
+    liveUrl: "https://daily-gigs.web.app/",
+    githubUrl: "https://github.com/FyslAhmd/histo-track-client",
+    color: "#459bd5",
+    featured: true,
+  },
+  {
     id: "histo-track",
     title: "Histo Track",
     subtitle: "Historical Artifacts Web",
@@ -36,7 +69,7 @@ export const projects: Project[] = [
     liveUrl: "https://histotrack1.web.app/",
     githubUrl: "https://github.com/FyslAhmd/histo-track-client",
     color: "#fc815c",
-    featured: true,
+    featured: false,
   },
   {
     id: "find-my-roomie",

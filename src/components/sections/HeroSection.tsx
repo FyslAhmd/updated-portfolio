@@ -57,7 +57,7 @@ export function HeroSection() {
         {/* Right Image */}
         <div className="z-50 hidden lg:block">
           <Image
-            src="/faysalHeroImage.png"
+            src="/hero.png"
             alt="Faysal Ahmad"
             width={900}
             height={900}

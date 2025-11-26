@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Nunito, Merriweather, League_Spartan } from "next/font/google";
 import "./globals.css";
+import "./suppress-warnings";
 import { siteConfig } from "@/constants/site-config";
 
 const nunito = Nunito({
