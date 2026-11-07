@@ -1,0 +1,59 @@
+Faysal Ahmad Patwary
+Backend Developer
+Dhaka,Bangladesh | +8801615553632 | info.faysal.32@gmail.com | Github | Linkedin | Portfolio
+
+Professional Summary
+Full Stack Software developer and Team Leader with experience delivering 25+ web applications across eCommerce, SaaS, AI, and IoT domains. Experienced in leading a multidisciplinary team of 3 developers, 1 UI/UX designer, and 1 graphics designer. Skilled in building scalable applications using React.js, Next.js, Node.js, NestJS, and modern database technologies. Focused on delivering reliable production systems, leading technical development, and translating business requirements into practical software solutions.
+
+Experience
+Fullstack Developer & Team Leader		   			         Feb 2026 - Present
+FB International BD
+Lead a multidisciplinary team of 5 members, overseeing task planning, code reviews, technical decisions, and project delivery.
+Successfully delivered 15+ web applications across eCommerce, SaaS, AI, and business management domains.
+Develop and maintain production-grade applications using React.js, Next.js, Node.js, NestJS, Express.js, PostgreSQL and MongoDB.
+Build and maintain scalable systems supporting 1,000+ users across multiple applications.
+Oversee system architecture, database design, deployment, troubleshooting, and performance optimization.
+
+Fullstack Developer								       Sep 2025 - Sep 2026
+Bangladesh Rice Research Institute
+Developed full-stack systems for agricultural advisory, data collection, call center operations, weather monitoring, and intelligent irrigation.
+Designed RESTful APIs, database schemas, and data integration workflows for agricultural and IoT-based applications.
+Implemented version control and CI/CD workflows to support development, deployment, and maintenance.
+
+Web Developer							     	       Aug 2025 - Feb 2026
+StepNextGenAI
+Developed responsive web applications using React.js and Next.js, with backend services built using Node.js, Express.js, and PostgreSQL.
+Integrated AI-powered features, SMS automation, and content generation workflows into client applications.
+Collaborated on frontend, backend, and API development to deliver business-focused software solutions.
+
+Skills
+Languages: JavaScript, TypeScript, SQL, Python
+Frontend: React.js, Next.js, Redux Toolkit, TanStack Query, Shadcn/UI, Framer Motion
+Backend: Node.js, Express.js, NestJS, REST APIs, JWT Authentication
+Databases & ORM: PostgreSQL, MySQL, MongoDB, Prisma ORM
+Cloud & DevOps: AWS (EC2, S3, IAM), CI/CD, Linux, Nginx
+Tools: Git, GitHub, Postman, Swagger/OpenAPI
+
+Projects
+SurfShare — Surf Photography Marketplace
+Developed a full-stack marketplace connecting photographers and customers, with role-based access for users, contributors, moderators, and administrators.
+Integrated payment processing with Stripe and PayPal, including marketplace payment distribution workflows.
+Implemented secure image delivery, watermark protection, AWS S3 storage, and dashboard functionality.
+Implemented contributor uploads, portfolio management, image moderation, search and filtering, favorites, shopping cart, and checkout workflows.
+Technologies: React.js, Next.js, Node.js, Express.js, Postgresql, AWS S3, Stripe, PayPal, Tailwind CSS, JWT, TanStack Query
+
+Bright Horizons Collective
+Developed a scalable website including public-facing pages and dedicated Parent and Admin dashboards.
+Implemented responsive layouts and functional dashboard features based on approved Figma designs and client requirements.
+Developed and deployed the full-stack application to a VPS, configured the production environment, and connected the client’s domain.
+Technologies: React.js, Next.js, Node.js, Nest.js, Postgresql, Stripe, Tailwind CSS, JWT, TanStack Query
+
+ZilkyWipes
+Developed a full-stack eCommerce platform with product browsing, shopping workflows, and administrative functionality.
+Built frontend and backend features using Next.js, Node.js, Express.js, and PostgreSQL.
+Implemented product and order management functionality and integrated frontend-backend workflows.
+Technologies: Next.js, React.js, Node.js, Express.js, PostgreSQL
+
+Education
+Bachelor of Science in Computer Science and Engineering (BSc in CSE)
+Daffodil International University | Jan 2022 – Dec 2025

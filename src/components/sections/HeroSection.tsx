@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { ArrowIcon } from "../ui-custom/ArrowIcon";
 import { SocialSidebar } from "../ui-custom/SocialSidebar";
 
@@ -27,28 +26,47 @@ export function HeroSection() {
             className="pointer-events-none text-4xl sm:text-5xl lg:text-6xl font-bold mb-4 leading-tight"
             style={{ fontFamily: 'var(--font-spartan)' }}
           >
-            Faysal Ahmad
+            Faysal Ahmad Patwary
           </h1>
           <p 
-            className="pointer-events-none italic text-lg sm:text-xl text-[#b0b2c3] mb-8"
+            className="pointer-events-none italic text-lg sm:text-xl text-[#b0b2c3] mb-3"
             style={{ fontFamily: 'var(--font-merriweather)' }}
           >
-            MERN Stack Developer
+            Full-Stack Developer &amp; Team Lead
           </p>
 
-          <div className="flex flex-wrap justify-center lg:justify-start gap-4">
-              <Link href="/assets/FaysalAhmad.pdf" download>
-                <button className="bg-[#4595eb] py-3 px-8 rounded font-extrabold bg-linear-to-l from-[#1595b6] to-[#1f2667e6] hover:scale-105 transition-transform duration-200 shadow-lg">
-                  Download CV
-                </button>
-              </Link>
+          <p className="max-w-xl text-sm leading-relaxed text-[#b0b2c3] sm:text-base lg:text-lg mb-5">
+            I lead teams and build reliable, scalable web applications across
+            SaaS, eCommerce, AI, and IoT.
+          </p>
 
-              <Link href="#aboutMe">
-                <button className="bg-[#4595eb] py-3 px-8 rounded font-extrabold bg-linear-to-l from-[#1595b6] to-[#1f2667e6] relative hover:scale-105 transition-transform duration-200 group shadow-lg">
-                  About Me
-                  <ArrowIcon className="hidden sm:block absolute top-1/2 -translate-y-1/2 -right-7 group-hover:-right-8 transition-all duration-200" />
-                </button>
-              </Link>
+          <div className="flex flex-wrap justify-center lg:justify-start gap-2 mb-8 text-xs sm:text-sm">
+            <span className="rounded-full border border-[#1788ae] px-3 py-1.5 text-[#47afa1]">
+              25+ web applications delivered
+            </span>
+            <span className="rounded-full border border-[#1788ae] px-3 py-1.5 text-[#47afa1]">
+              React · Next.js · Node.js · NestJS
+            </span>
+          </div>
+
+          <div className="flex flex-wrap justify-center lg:justify-start gap-4">
+              <a
+                href="/assets/Fullstack%20Developer.pdf"
+                download="Faysal-Ahmad-Patwary-CV.pdf"
+                className="bg-[#4595eb] py-3 px-8 rounded font-extrabold bg-linear-to-l from-[#1595b6] to-[#1f2667e6] hover:scale-105 transition-transform duration-200 shadow-lg"
+              >
+                Download CV
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/faysal-ahmad-patwary/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-[#4595eb] py-3 px-8 rounded font-extrabold bg-linear-to-l from-[#1595b6] to-[#1f2667e6] relative hover:scale-105 transition-transform duration-200 group shadow-lg"
+              >
+                View LinkedIn
+                <ArrowIcon className="hidden sm:block absolute top-1/2 -translate-y-1/2 -right-7 group-hover:-right-8 transition-all duration-200" />
+              </a>
           </div>
       </div>
 
