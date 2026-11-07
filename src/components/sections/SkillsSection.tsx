@@ -2,48 +2,85 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { skills, skillCategories } from "@/data/skills";
-import { 
-  FaHtml5, FaJs, FaReact, FaNodeJs, FaDocker, FaGithub, FaFigma 
+import {
+  skills,
+  skillCategories,
+  type SkillCategory,
+} from "@/data/skills";
+import type { IconType } from "react-icons";
+import {
+  FaAws,
+  FaCode,
+  FaDatabase,
+  FaGitAlt,
+  FaGithub,
+  FaJs,
+  FaLinux,
+  FaNodeJs,
+  FaPython,
+  FaReact,
 } from "react-icons/fa";
-import { 
-  SiTypescript, SiNextdotjs, SiTailwindcss, SiFramer, SiReactquery, 
-  SiExpress, SiMongodb, SiPostgresql, SiMysql, SiFirebase, SiPostman, SiVite 
+import {
+  SiExpress,
+  SiFramer,
+  SiJsonwebtokens,
+  SiMongodb,
+  SiMysql,
+  SiNestjs,
+  SiNextdotjs,
+  SiNginx,
+  SiPostgresql,
+  SiPostman,
+  SiPrisma,
+  SiReactquery,
+  SiRedux,
+  SiShadcnui,
+  SiSwagger,
+  SiTypescript,
 } from "react-icons/si";
 
 // Icon mapping
-const iconMap: { [key: string]: any } = {
-  "HTML/CSS": FaHtml5,
+const iconMap: Record<string, IconType> = {
   "JavaScript": FaJs,
   "TypeScript": SiTypescript,
+  SQL: FaDatabase,
+  Python: FaPython,
   "React.js": FaReact,
   "Next.js": SiNextdotjs,
-  "Tailwind CSS": SiTailwindcss,
+  "Redux Toolkit": SiRedux,
   "Framer Motion": SiFramer,
   "TanStack Query": SiReactquery,
+  "Shadcn/UI": SiShadcnui,
   "Node.js": FaNodeJs,
   "Express.js": SiExpress,
+  NestJS: SiNestjs,
+  "REST APIs": FaCode,
+  "JWT Authentication": SiJsonwebtokens,
   "MongoDB": SiMongodb,
   "PostgreSQL": SiPostgresql,
   "MySQL": SiMysql,
-  "Firebase": SiFirebase,
-  "Git/GitHub": FaGithub,
-  "Docker": FaDocker,
-  "Figma": FaFigma,
+  "Prisma ORM": SiPrisma,
+  "AWS (EC2, S3, IAM)": FaAws,
+  "CI/CD": FaCode,
+  Linux: FaLinux,
+  Nginx: SiNginx,
+  Git: FaGitAlt,
+  GitHub: FaGithub,
   "Postman": SiPostman,
-  "Vite": SiVite,
+  "Swagger/OpenAPI": SiSwagger,
 };
 
 export function SkillsSection() {
-  const [activeCategory, setActiveCategory] = useState<string>("frontend");
+  const [activeCategory, setActiveCategory] =
+    useState<SkillCategory>("languages");
 
-  const categories = [
-    { id: "frontend", label: "Frontend" },
-    { id: "backend", label: "Backend" },
-    { id: "tools", label: "Tools" },
-  ];
+  const categories = (Object.keys(skillCategories) as SkillCategory[]).map(
+    (id) => ({ id, label: skillCategories[id].title })
+  );
 
-  const filteredSkills = skills.filter(skill => skill.category === activeCategory);
+  const filteredSkills = skills.filter(
+    (skill) => skill.category === activeCategory
+  );
 
   return (
     <section id="skills" className="bg-[#111] py-20 max-w-7xl mx-auto relative">
@@ -54,7 +91,8 @@ export function SkillsSection() {
             Technical Proficiency
           </h2>
           <p className="text-[#b0b2c3] max-w-2xl mx-auto">
-            A comprehensive overview of my technical skills and tools I use to build digital products.
+            The languages, frameworks, infrastructure, and tools I use to build
+            reliable production applications.
           </p>
         </div>
 
@@ -82,11 +120,8 @@ export function SkillsSection() {
         >
           <AnimatePresence mode="popLayout">
             {filteredSkills.map((skill) => {
-              const Icon = iconMap[skill.name] || FaHtml5;
-              const categoryColor = 
-                skill.category === 'frontend' ? skillCategories.frontend.color :
-                skill.category === 'backend' ? skillCategories.backend.color :
-                skillCategories.tools.color;
+              const Icon = iconMap[skill.name] || FaCode;
+              const categoryColor = skillCategories[skill.category].color;
 
               return (
                 <motion.div
