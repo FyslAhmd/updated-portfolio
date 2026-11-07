@@ -12,7 +12,7 @@ export function ExperienceSection() {
         className="text-3xl sm:text-4xl md:text-[40px] bg-[#111] relative z-10 font-bold px-4 py-2 w-max mx-auto text-center text-[#1788ae] sm:border-b-2 border-[#1788ae] mb-12 sm:mb-16"
         style={{ fontFamily: "var(--font-spartan)" }}
       >
-        Work Experience
+        Professional Experience
       </h2>
 
       {/* Experience List */}
@@ -63,10 +63,12 @@ export function ExperienceSection() {
                     {exp.duration}
                   </span>
                 </div>
-                <div className="flex items-center gap-2">
-                  <MapPin className="w-4 h-4 text-[#fc815c]" />
-                  <span className="text-xs sm:text-sm">{exp.location}</span>
-                </div>
+                {exp.location && (
+                  <div className="flex items-center gap-2">
+                    <MapPin className="w-4 h-4 text-[#fc815c]" />
+                    <span className="text-xs sm:text-sm">{exp.location}</span>
+                  </div>
+                )}
               </div>
             </div>
 
@@ -85,7 +87,7 @@ export function ExperienceSection() {
                 Key Responsibilities
               </h4>
               <ul className="grid gap-2">
-                {exp.responsibilities.slice(0, 4).map((responsibility, idx) => (
+                {exp.responsibilities.map((responsibility, idx) => (
                   <li
                     key={idx}
                     className="text-sm text-[#b0b2c3] flex items-start gap-2 pl-2 sm:pl-4 border-l-2 border-[#333] hover:border-[#1788ae] transition-colors"
@@ -94,11 +96,6 @@ export function ExperienceSection() {
                     <span className="flex-1 text-xs sm:text-sm">{responsibility}</span>
                   </li>
                 ))}
-                {exp.responsibilities.length > 4 && (
-                  <li className="text-xs text-[#47afa1] italic pl-4 sm:pl-6">
-                    +{exp.responsibilities.length - 4} more responsibilities...
-                  </li>
-                )}
               </ul>
             </div>
 

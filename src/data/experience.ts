@@ -5,78 +5,90 @@ export interface Experience {
   duration: string;
   startDate: string;
   endDate: string;
-  location: string;
+  location?: string;
   description: string;
   responsibilities: string[];
   technologies: string[];
-  companyLogo?: string;
   companyUrl?: string;
 }
 
 export const experiences: Experience[] = [
   {
-    id: "company-1",
-    company: "Bangladesh Rice Research Institute",
-    position: "Fullstack Developer - Intern",
-    duration: "3 months",
-    startDate: "Sep 2025",
+    id: "fb-international-bd",
+    company: "FB International BD",
+    position: "Full-Stack Developer & Team Lead",
+    duration: "Current",
+    startDate: "Feb 2026",
     endDate: "Present",
-    location: "Gazipur, Bangladesh",
     description:
-      "Developed and maintained full-stack web applications to support BRRI’s agricultural-advisory, data-collection, meteorological and farm-management systems for improved service delivery to farmers and stakeholders.",
+      "Lead a multidisciplinary team delivering production web applications across eCommerce, SaaS, AI, and business-management domains.",
     responsibilities: [
-      "Built responsive frontends and scalable backends for systems like Agro-Advisory, Data Collection, Call Center Dashboard, Agromet Weather Station, and Intelligent Irrigation.",
-      "Developed REST APIs, MySQL schemas, and data-flow integrations for farmer data, surveys, weather data, and advisory automation.",
-      "Implemented CI/CD workflows and used Git for version control and collaborative development.",
-      "Improved UI/UX and performance to support BRRI teams in delivering efficient, data-driven agricultural services.",
+      "Lead a team of five across development, UI/UX, and graphic design, overseeing task planning, code reviews, technical decisions, and project delivery.",
+      "Delivered 15+ web applications across eCommerce, SaaS, AI, and business-management domains.",
+      "Develop and maintain production-grade applications with React.js, Next.js, Node.js, NestJS, Express.js, PostgreSQL, and MongoDB.",
+      "Build and maintain scalable systems that support 1,000+ users across multiple applications.",
+      "Oversee system architecture, database design, deployment, troubleshooting, and performance optimization.",
     ],
     technologies: [
       "React.js",
-      "Javascript",
+      "Next.js",
+      "Node.js",
+      "NestJS",
+      "Express.js",
+      "PostgreSQL",
+      "MongoDB",
+      "System Architecture",
+      "Performance Optimization",
+    ],
+  },
+  {
+    id: "bangladesh-rice-research-institute",
+    company: "Bangladesh Rice Research Institute",
+    position: "Full-Stack Developer",
+    duration: "1 year",
+    startDate: "Sep 2025",
+    endDate: "Sep 2026",
+    description:
+      "Developed full-stack systems for agricultural advisory, data collection, call-center operations, weather monitoring, and intelligent irrigation.",
+    responsibilities: [
+      "Designed RESTful APIs, database schemas, and data-integration workflows for agricultural and IoT-based applications.",
+      "Built systems that supported agricultural advisory, data collection, call-center operations, weather monitoring, and intelligent irrigation.",
+      "Implemented version-control and CI/CD workflows to support development, deployment, and maintenance.",
+    ],
+    technologies: [
+      "React.js",
       "Node.js",
       "Express.js",
-      "MySQL",
-      "Tailwind CSS",
-      "DaisyUI",
-      "Framer Motion",
-      "Git",
-      "Rest API",
+      "REST APIs",
+      "Database Design",
+      "IoT",
       "CI/CD",
+      "Git",
     ],
     companyUrl: "https://brri.gov.bd/",
   },
   {
-    id: "company-2",
+    id: "step-next-gen-ai",
     company: "StepNextGenAI",
-    position: "Web Developer - Intern",
-    duration: "4 Months",
-    startDate: "August 2025",
-    endDate: "Present",
-    location: "Dhaka, Bangladesh",
+    position: "Web Developer",
+    duration: "7 months",
+    startDate: "Aug 2025",
+    endDate: "Feb 2026",
     description:
-      "Worked on AI-powered client projects, building modern full-stack applications and enhancing user interaction through intelligent automation.",
+      "Developed responsive, business-focused web applications and backend services, including AI-powered features and automated workflows.",
     responsibilities: [
-      "Developed responsive and dynamic web applications using React.js, Next.js, Tailwind, Shadcn UI, and TypeScript.",
-      "Built RESTful APIs, backend services, and database integrations using Node.js, Express.js, PostgreSQL, and Docker containers.",
-      "Implemented real-time AI features, including voice & video interactions, custom AI agents, automated summaries, and chatbot auto-reply systems.",
-      "Integrated SMS automation, auto-post generation, and other AI-driven enhancements for client platforms like Compass AI and NakshiBari.",
+      "Developed responsive applications with React.js and Next.js, backed by Node.js, Express.js, and PostgreSQL services.",
+      "Integrated AI-powered features, SMS automation, and content-generation workflows into client applications.",
+      "Collaborated across frontend, backend, and API development to deliver practical business software.",
     ],
     technologies: [
-      "JavaScript",
-      "TypeScript",
       "React.js",
       "Next.js",
       "Node.js",
       "Express.js",
       "PostgreSQL",
-      "Docker",
-      "Tailwind CSS",
-      "DaisyUI",
-      "Shadcn UI",
-      "React Bits",
-      "Framer Motion",
-      "REST API",
-      "Git",
+      "AI Integrations",
+      "REST APIs",
     ],
     companyUrl: "https://stepnextgenai.com/",
   },
