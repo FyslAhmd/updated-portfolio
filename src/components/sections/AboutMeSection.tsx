@@ -4,19 +4,20 @@ import Image from "next/image";
 
 export function AboutMeSection() {
   const technologies = [
-    "tailwindcss",
-    "daisyui",
-    "javascript",
+    "typescript",
     "react.js",
+    "next.js",
     "node.js",
+    "nestjs",
     "express.js",
-    "mongoDB",
-    "git",
-    "github",
-    "figma",
+    "postgresql",
+    "mongodb",
+    "prisma",
+    "aws",
+    "ci/cd",
   ];
 
-  const mernStack = [
+  const coreStack = [
     {
       name: "MongoDB",
       icon: "/assets/icons/mongodb.svg",
@@ -56,13 +57,12 @@ export function AboutMeSection() {
             ABOUT ME
           </h3>
           <p className="md:text-lg font-medium text-justify">
-            My goal is to excel as a front-end developer by utilizing my skills
-            in HTML, CSS, JavaScript, Tailwind CSS, and React.js. I am dedicated
-            to crafting responsive, user-friendly web interfaces that enhance
-            user experience and performance. With a strong foundation in modern
-            web technologies and a collaborative mindset, I strive to contribute
-            to impactful projects, support team growth, and drive digital
-            innovation
+            I&apos;m a full-stack software developer and team leader with experience
+            delivering 25+ web applications across eCommerce, SaaS, AI, and IoT.
+            I build reliable production systems with React.js, Next.js, Node.js,
+            NestJS, and modern databases translating business requirements into
+            practical software while leading technical delivery, architecture,
+            and team collaboration.
           </p>
 
           {/* Technologies Tags */}
@@ -77,11 +77,11 @@ export function AboutMeSection() {
             ))}
           </ul>
 
-          {/* MERN Stack Tooltip Section */}
+          {/* Core stack tooltip section */}
           <section className="">
             <div className="tooltip-main">
               <div className="tooltip-container">
-                {mernStack.map((item, index) => (
+                {coreStack.map((item, index) => (
                   <div
                     key={index}
                     className={`tooltip-icon ${item.name.toLowerCase().split('.')[0]}`}
