@@ -1,11 +1,11 @@
 export const siteConfig = {
   name: "Faysal Ahmad Patwary",
-  title: "Faysal Ahmad Patwary | MERN Stack Developer",
-  description: "Full-stack MERN developer specializing in React.js, Node.js, Express.js, and MongoDB. Building modern web applications with clean code and excellent user experience.",
-  url: "https://faysalahmad.dev", // Update with your actual domain
+  title: "Faysal Ahmad Patwary | FullStack Developer",
+  description: "Fullstack developer specializing in React.js, Node.js, Express.js, and MongoDB. Building modern web applications with clean code and excellent user experience.",
+  url: "https://faysalpatwary.com", // Update with your actual domain
   author: {
     name: "Faysal Ahmad Patwary",
-    role: "MERN Stack Developer",
+    role: "FullStack Developer",
     email: "info.faysal.32@gmail.com",
     phone: "+8801615553632",
     location: "Bangladesh",
@@ -18,7 +18,7 @@ export const siteConfig = {
     whatsapp: "https://wa.me/+8801615553632?text=Hi, How are you?",
   },
   keywords: [
-    "MERN Stack Developer",
+    "FullStack Developer",
     "React Developer",
     "Node.js Developer",
     "Full Stack Developer",
